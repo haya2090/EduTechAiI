@@ -1,0 +1,107 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f0f0f0;
+  --foreground: #1a1a1a;
+  --primary: #ff6b35;
+  --secondary: #4ecdc4;
+  --accent: #45b7d1;
+  --warning: #f7b731;
+  --success: #26de81;
+  --danger: #fc5c65;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #1a1a1a;
+    --foreground: #f0f0f0;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+}
+
+/* Neobrutalism Styles */
+.neobrutalism-box {
+  background: white;
+  border: 4px solid #000;
+  box-shadow: 8px 8px 0px #000;
+  transform: translate(-2px, -2px);
+  transition: all 0.2s ease;
+}
+
+.neobrutalism-box:hover {
+  transform: translate(0px, 0px);
+  box-shadow: 4px 4px 0px #000;
+}
+
+.neobrutalism-button {
+  background: var(--primary);
+  border: 3px solid #000;
+  box-shadow: 6px 6px 0px #000;
+  transform: translate(-3px, -3px);
+  transition: all 0.2s ease;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.neobrutalism-button:hover {
+  transform: translate(0px, 0px);
+  box-shadow: 3px 3px 0px #000;
+}
+
+.neobrutalism-card {
+  background: white;
+  border: 3px solid #000;
+  box-shadow: 6px 6px 0px #000;
+  transform: translate(-3px, -3px);
+  transition: all 0.3s ease;
+}
+
+.neobrutalism-card:hover {
+  transform: translate(0px, 0px);
+  box-shadow: 3px 3px 0px #000;
+}
+
+.geometric-shape {
+  background: var(--secondary);
+  border: 3px solid #000;
+  transform: rotate(-5deg);
+}
+
+.geometric-shape-alt {
+  background: var(--accent);
+  border: 3px solid #000;
+  transform: rotate(5deg);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border: 2px solid #000;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--primary);
+  border: 2px solid #000;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #e55a2b;
+}
